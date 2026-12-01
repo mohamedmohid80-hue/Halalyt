@@ -295,6 +295,9 @@ Rules: one sound per visual event. Never stack two on the same frame. No sounds 
 - [ ] One sound per visual event, voice always on top
 - [ ] Dua + CTA at the end
 
+## Script structure
+Explainer / teaching videos (e.g. "are dogs haram?") flow naturally with spoken transitions ("Let's start with…", "Where it changes is…", "Now what about…"). Do NOT use "First / Second / Third" or numbered points. Numbered structure is only for list-format videos (levels, "3 ways to…", "7 acts that…").
+
 ## YouTube descriptions
 Every description (from Ep10 on) starts with this block, exactly as written, before anything else:
 
