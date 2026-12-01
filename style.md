@@ -294,3 +294,13 @@ Rules: one sound per visual event. Never stack two on the same frame. No sounds 
 - [ ] Every clip trimmed, labeled with its source
 - [ ] One sound per visual event, voice always on top
 - [ ] Dua + CTA at the end
+
+## YouTube descriptions
+Every description (from Ep10 on) starts with this block, exactly as written, before anything else:
+
+```
+new video every Monday & Friday!
+
+visit our patreon 💚:
+https://patreon.com/haditeachings
+```
