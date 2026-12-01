@@ -102,7 +102,7 @@ const SC=[
  I(97.2,'fade',PHX('scale',110,140,960,580),{idle:'zoom'}),
  I(97.6,'fade',REFT('Sahih Muslim 2581',1170,700),q),
  I(99.3,'wipe',HW('"do you know who the bankrupt is?"',1170,160,52),{d:.7}),
- I(100.2,'wipe',CIRC(1695,195,110,40),{d:.4}),
+ I(100.2,'wipe',CIRC(1657,195,95,38),{d:.4}),
  I(102.6,'wipe',HW('"someone with no money"',1170,230,44,'#8A8F98'),{d:.5}),
  I(105.3,'wipe',HW('the real bankrupt comes with:',1170,295,44,'#151515'),{d:.6}),
  I(107.6,'pop',HW('Day of Judgement',1170,780,44,'#9A7B4F'),q),
