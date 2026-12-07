@@ -61,3 +61,57 @@ Same set-up as Ep 7 ("What did Muslims do 1400 years ago").
 
 Every F image has people in it, except #6, where the shepherd is the Prophet ﷺ and is left out on purpose.
 Tip: keep the two thumbnail characters (white thobe and brown thobe) as the recurring locals in the F scenes where people are close up.
+
+## File names (what you generate) → video order
+
+Name each file by its label (F1.png, W1.png…). The video order is only for me.
+
+| File | Video # | Line |
+|---|---|---|
+| F1 | 1 | How did Muslims make money fourteen hundred years ago? |
+| W1 | 2 | no offices |
+| W2 | 3 | no salaries |
+| W3 | 4 | no online businesses |
+| F2 | 5 | they all worked with their hands |
+| F3 | 6 | before he became a prophet, he was a shepherd |
+| W4 | 7 | every prophet shepherded sheep |
+| W5 | 8 | for a few qirats |
+| F4 | 9 | he became a trader, caravans to Syria |
+| W6 | 10 | al-Amin, the trustworthy one |
+| W7 | 11 | Khadijah, a successful businesswoman |
+| F5 | 12 | trade was the heart of Makkah |
+| F6 | 13 | the caravans of winter and summer |
+| W8 | 14 | south to Yemen, north to Syria |
+| F7 | 15 | spices, cloth, leather |
+| F8 | 16 | when the Muslims moved to Madinah |
+| F9 | 17 | the Ansar were farmers, date palms |
+| W9 | 18 | their wealth was in their land |
+| F10 | 19 | the Muhajirun were traders, in the market |
+| W10 | 20 | he had nothing |
+| W11 | 21 | half of everything he owned |
+| W12 | 22 | just show me the market |
+| W13 | 23 | profit on dried yogurt and butter |
+| W14 | 24 | one of the richest companions |
+| F11 | 25 | Abu Bakr was a merchant too |
+| W15 | 26 | busy with the affairs of the Muslims |
+| F12 | 27 | Khabbab was a blacksmith |
+| F13 | 28 | collect a grass called idhkhir |
+| W16 | 29 | sell it to the goldsmiths |
+| W17 | 30 | to pay for his wedding feast |
+| F14 | 31 | women worked too |
+| W18 | 32 | gave what she earned in charity |
+| W19 | 33 | better food than what he earned with his own hands |
+| F15 | 34 | take a rope, collect firewood, carry it on your back |
+| W20 | 35 | than to ask people for money |
+| W21 | 36 | Allah has permitted trade and forbidden interest |
+| W22 | 37 | no loans with interest |
+| F16 | 38 | a pile of food in the market |
+| W23 | 39 | it got rained on |
+| W24 | 40 | whoever cheats is not one of us |
+| F17 | 41 | honest buyer and seller, their deal is blessed |
+| W25 | 42 | lie and hide things, the blessing is wiped out |
+| F18 | 43 | on Friday, when the prayer is over |
+| W26 | 44 | spread out in the land |
+| F19 | 45 | shepherds, traders, farmers, blacksmiths, craftsmen |
+| F20 | 46 | some became rich, some had very little |
+| F21 | 47 | they never let money come before Allah |
