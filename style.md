@@ -307,3 +307,8 @@ new video every Monday & Friday!
 visit our patreon 💚:
 https://patreon.com/haditeachings
 ```
+
+## What performs (channel data)
+- Best so far: "What did ancient Muslims actually do all day" (Ep7). Curiosity + history + an everyday angle; works for non-Muslims too.
+- Good but well behind it: "How your poses might imitate satanic rituals" (Ep6). A warning hook pulls in a narrower audience.
+- Lean towards "what was life actually like for early Muslims" ideas.
