@@ -152,6 +152,9 @@ def under(t, c="#151515", mark=None, size=96):
 def qunder(t, src):
     return f'<div class="qunder">{t}<div class="qs">{src}</div></div>'
 
+# drawings that run off the edge of the frame are shown full size, words in their empty corner
+FULLW = {"W8", "W18"}
+
 WOV = {
  "W1": (xx(1500, 120), under("no offices", "#E31B1B")),
  "W2": (xx(1500, 120), under("no salaries", "#E31B1B")),
@@ -160,7 +163,7 @@ WOV = {
  "W5": ("", under("a few qirats") + ref("Sahih al-Bukhari 2262")),
  "W6": ("", under("al-Amin, the trustworthy one", mark="#FFE14D")),
  "W7": ("", under("a successful businesswoman")),
- "W8": (hw("Yemen", 120, 820, 110, "#2F80ED", 0) + hw("Syria", 1560, 470, 110, "#E8590C", 0), under("south to Yemen · north to Syria") + ref("Tafsir Ibn Kathir")),
+ "W8": (hw("Yemen", 120, 820, 120, "#2F80ED", 0) + hw("Syria", 1560, 470, 120, "#E8590C", 0) + ref("Tafsir Ibn Kathir"), ""),
  "W9": ("", under("date palms", "#1FA34A")),
  "W10": ("", under("Abdur Rahman ibn Awf had <u>nothing</u>")),
  "W11": ("", under("half of everything")),
@@ -170,7 +173,7 @@ WOV = {
  "W15": ("", qunder("“…now I will be busy with the affairs of the Muslims.”", "Sahih al-Bukhari 2070")),
  "W16": ("", under("sold to the goldsmiths", "#C98A0B")),
  "W17": ("", under("his wedding feast") + ref("Sahih al-Bukhari 2089")),
- "W18": ("", under("charity", "#1FA34A") + ref("Sahih Muslim 2452")),
+ "W18": (hw("charity", 220, 820, 120, "#1FA34A", -3) + ref("Sahih Muslim 2452"), ""),
  "W19": ("", qunder("“No one has eaten better food than what he earned with his own hands.”", "Sahih al-Bukhari 2072")),
  "W20": (xx(280, 560, 220), under("work &gt; asking", mark="#FFE14D")),
  "W21": ("", qunder("“Allah has permitted trade and has forbidden interest.”", "Surah al-Baqarah 2:275")),
@@ -182,6 +185,9 @@ WOV = {
 }
 
 
+BG = {}
+
+
 def main():
     img_dir = OUT / "img"
     img_dir.mkdir(parents=True, exist_ok=True)
@@ -189,6 +195,10 @@ def main():
         im = Image.open(p).convert("RGB")
         im.thumbnail((1280, 720))
         im.save(img_dir / (p.stem + ".jpg"), quality=82)
+        # board colour = the drawing's own paper colour, so no edge shows
+        w, h = im.size
+        px = sorted(im.getpixel((x, y)) for x in range(0, w, 16) for y in (3, h - 4))
+        BG[p.stem] = "#%02x%02x%02x" % px[len(px) // 2]
 
     t = 0.0
     out = ['<div class="grid">']
@@ -197,9 +207,9 @@ def main():
         kind = F if img.startswith("F") else W
         f = lambda x: f"{int(x // 60)}:{int(x % 60):02d}"
         out.append(
-            f'<div class="panel"><div class="frame"><div class="scene {"wbg" if kind == W else ""}">'
+            f'<div class="panel"><div class="frame"><div class="scene" style="background:{BG[img] if kind == W else '#111'}">'
             + (f'<img class="bgimg" src="img/{img}.jpg">{ov}' if kind == F else
-             f'<div class="wimg"><img class="bgimg" src="img/{img}.jpg">{WOV[img][0]}</div>{WOV[img][1]}')
+             f'<div class="wimg{" full" if img in FULLW else ""}"><img class="bgimg" src="img/{img}.jpg">{WOV[img][0]}</div>{WOV[img][1]}')
             + '</div></div>'
             f'<div class="meta"><div class="t">#{i} · ~{f(t)} · {dur:.1f}s '
             f'<span class="tag {"f" if kind == F else "w"}">{kind}</span> <span class="file">{img}</span><span class="pt">{pt}</span></div>'
@@ -238,8 +248,8 @@ h1{{font:900 38px Poppins;margin-bottom:6px}}
 .row{{font-size:12.5px;opacity:.85;margin-top:3px}}.row b{{font-size:11px;text-transform:uppercase;margin-right:6px}}
 .fl b{{color:#8E44AD}}
 .pt{{float:right;font:900 11px Nunito;color:#999;letter-spacing:.5px;margin-top:5px}}
-.wimg .bgimg{{mix-blend-mode:multiply}}
 .wimg{{position:absolute;left:192px;top:10px;width:1920px;height:1080px;transform:scale(.8);transform-origin:0 0}}
+.wimg.full{{left:0;top:0;transform:none}}
 .under{{position:absolute;left:0;right:0;top:880px;text-align:center;font:700 96px Caveat;line-height:1.1}}
 .qunder{{position:absolute;left:120px;right:120px;top:875px;text-align:center;font:italic 700 50px 'Comic Neue';color:#151515;line-height:1.15}}
 .qunder .qs{{font-size:28px;margin-top:4px}}
