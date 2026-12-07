@@ -1,0 +1,1145 @@
+{
+ "end": 239.8,
+ "shots": [
+  {
+   "img": "F1",
+   "t": 0.0,
+   "move": "zin",
+   "bg": "#a26e3f",
+   "items": [
+    {
+     "k": "cap",
+     "t": "HOW DID MUSLIMS MAKE MONEY<br>1400 YEARS AGO?",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "img": "W1",
+   "t": 3.42,
+   "move": "pop",
+   "bg": "#fefaf0",
+   "items": [
+    {
+     "k": "xx",
+     "x": 1500,
+     "y": 120,
+     "s": 220,
+     "img": true,
+     "at": 3.92
+    },
+    {
+     "k": "under",
+     "t": "no offices",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 3.76
+    }
+   ]
+  },
+  {
+   "img": "W2",
+   "t": 4.8,
+   "move": "pop",
+   "bg": "#fdfaf2",
+   "items": [
+    {
+     "k": "xx",
+     "x": 1500,
+     "y": 120,
+     "s": 220,
+     "img": true,
+     "at": 5.04
+    },
+    {
+     "k": "under",
+     "t": "no salaries",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 5.04
+    }
+   ]
+  },
+  {
+   "img": "W3",
+   "t": 5.86,
+   "move": "pop",
+   "bg": "#fefbf0",
+   "items": [
+    {
+     "k": "xx",
+     "x": 1300,
+     "y": 100,
+     "s": 220,
+     "img": true,
+     "at": 6.22
+    },
+    {
+     "k": "under",
+     "t": "no online businesses",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 6.22
+    }
+   ]
+  },
+  {
+   "img": "F2",
+   "t": 7.6,
+   "move": "zin",
+   "bg": "#99732c",
+   "items": [
+    {
+     "k": "cap",
+     "t": "THEY ALL WORKED",
+     "at": 11.4
+    },
+    {
+     "k": "capb",
+     "t": "WITH THEIR HANDS",
+     "at": 13.8
+    }
+   ]
+  },
+  {
+   "img": "F3",
+   "t": 15.34,
+   "move": "panR",
+   "bg": "#b2c7e5",
+   "items": [
+    {
+     "k": "cap",
+     "t": "BEFORE PROPHETHOOD",
+     "at": 17.78
+    },
+    {
+     "k": "cap",
+     "t": "A SHEPHERD",
+     "at": 19.84
+    }
+   ]
+  },
+  {
+   "img": "W4",
+   "t": 20.58,
+   "move": "pop",
+   "bg": "#fdfbf0",
+   "items": [
+    {
+     "k": "quote",
+     "t": "“Allah did not send any prophet except that he shepherded sheep.”",
+     "src": "Sahih al-Bukhari 2262",
+     "at": 21.74
+    },
+    {
+     "k": "hw",
+     "t": "you too?",
+     "x": 180,
+     "y": 120,
+     "size": 110,
+     "c": "#151515",
+     "rot": -2,
+     "img": true,
+     "at": 27.36
+    },
+    {
+     "k": "hw",
+     "t": "yes!",
+     "x": 1450,
+     "y": 80,
+     "size": 120,
+     "c": "#1FA34A",
+     "rot": -2,
+     "img": true,
+     "at": 29.78
+    }
+   ]
+  },
+  {
+   "img": "W5",
+   "t": 30.22,
+   "move": "pop",
+   "bg": "#fdfaf0",
+   "items": [
+    {
+     "k": "under",
+     "t": "the sheep of Makkah",
+     "c": "#151515",
+     "mark": null,
+     "at": 31.42
+    },
+    {
+     "k": "under",
+     "t": "for a few qirats",
+     "c": "#151515",
+     "mark": null,
+     "at": 33.38
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2262",
+     "at": 31.22
+    }
+   ]
+  },
+  {
+   "img": "F4",
+   "t": 34.74,
+   "move": "panR",
+   "bg": "#e17250",
+   "items": [
+    {
+     "k": "cap",
+     "t": "A TRADER",
+     "at": 36.16
+    },
+    {
+     "k": "hw",
+     "t": "→ Syria",
+     "x": 1380,
+     "y": 260,
+     "size": 120,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 39.54
+    }
+   ]
+  },
+  {
+   "img": "W6",
+   "t": 40.2,
+   "move": "pop",
+   "bg": "#fdfbf1",
+   "items": [
+    {
+     "k": "under",
+     "t": "so honest…",
+     "c": "#151515",
+     "mark": null,
+     "at": 41.06
+    },
+    {
+     "k": "under",
+     "t": "al-Amin, the trustworthy one",
+     "c": "#151515",
+     "mark": "#FFE14D",
+     "at": 43.1
+    }
+   ]
+  },
+  {
+   "img": "W7",
+   "t": 45.48,
+   "move": "pop",
+   "bg": "#fdfbf3",
+   "items": [
+    {
+     "k": "under",
+     "t": "Khadijah",
+     "c": "#151515",
+     "mark": null,
+     "at": 45.82
+    },
+    {
+     "k": "under",
+     "t": "a successful businesswoman",
+     "c": "#151515",
+     "mark": null,
+     "at": 47.6
+    }
+   ]
+  },
+  {
+   "img": "F5",
+   "t": 50.54,
+   "move": "zin",
+   "bg": "#a4d1fc",
+   "items": [
+    {
+     "k": "cap",
+     "t": "MAKKAH",
+     "at": 50.84
+    }
+   ]
+  },
+  {
+   "img": "F6",
+   "t": 52.92,
+   "move": "zin",
+   "bg": "#a6a9b7",
+   "items": [
+    {
+     "k": "ref",
+     "t": "Surah Quraysh 106:2",
+     "at": 54.3
+    },
+    {
+     "k": "capb",
+     "t": "“THE CARAVAN OF WINTER AND SUMMER”",
+     "at": 55.32
+    }
+   ]
+  },
+  {
+   "img": "W8",
+   "t": 57.57,
+   "move": "full",
+   "bg": "#fdfbf1",
+   "items": [
+    {
+     "k": "hw",
+     "t": "Yemen",
+     "x": 120,
+     "y": 820,
+     "size": 130,
+     "c": "#2F80ED",
+     "rot": 0,
+     "img": true,
+     "at": 60.3
+    },
+    {
+     "k": "hw",
+     "t": "Syria",
+     "x": 1560,
+     "y": 470,
+     "size": 130,
+     "c": "#E8590C",
+     "rot": 0,
+     "img": true,
+     "at": 62.44
+    },
+    {
+     "k": "ref",
+     "t": "Tafsir Ibn Kathir",
+     "at": 58.57
+    }
+   ]
+  },
+  {
+   "img": "F7",
+   "t": 63.28,
+   "move": "zin",
+   "bg": "#af6223",
+   "items": [
+    {
+     "k": "hw",
+     "t": "spices",
+     "x": 1000,
+     "y": 820,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 65.14
+    },
+    {
+     "k": "hw",
+     "t": "cloth",
+     "x": 140,
+     "y": 300,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 66.08
+    },
+    {
+     "k": "hw",
+     "t": "leather",
+     "x": 160,
+     "y": 60,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 66.82
+    }
+   ]
+  },
+  {
+   "img": "F8",
+   "t": 68.02,
+   "move": "zin",
+   "bg": "#a7cefd",
+   "items": [
+    {
+     "k": "cap",
+     "t": "MADINAH",
+     "at": 69.2
+    }
+   ]
+  },
+  {
+   "img": "F9",
+   "t": 71.22,
+   "move": "panU",
+   "bg": "#8c7e54",
+   "items": [
+    {
+     "k": "cap",
+     "t": "THE ANSAR",
+     "at": 71.5
+    },
+    {
+     "k": "cap",
+     "t": "THE ANSAR · FARMERS",
+     "at": 73.72
+    }
+   ]
+  },
+  {
+   "img": "W9",
+   "t": 74.74,
+   "move": "pop",
+   "bg": "#fefdf2",
+   "items": [
+    {
+     "k": "under",
+     "t": "date palms",
+     "c": "#1FA34A",
+     "mark": null,
+     "at": 75.82
+    },
+    {
+     "k": "under",
+     "t": "date palms & land",
+     "c": "#1FA34A",
+     "mark": null,
+     "at": 76.96
+    }
+   ]
+  },
+  {
+   "img": "F10",
+   "t": 77.9,
+   "move": "zin",
+   "bg": "#a7d3fe",
+   "items": [
+    {
+     "k": "cap",
+     "t": "THE MUHAJIRUN",
+     "at": 78.12
+    },
+    {
+     "k": "cap",
+     "t": "THE MUHAJIRUN · TRADERS",
+     "at": 80.42
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2047",
+     "at": 82.54
+    }
+   ]
+  },
+  {
+   "img": "W10",
+   "t": 83.6,
+   "move": "pop",
+   "bg": "#fcfcf3",
+   "items": [
+    {
+     "k": "under",
+     "t": "one story…",
+     "c": "#151515",
+     "mark": null,
+     "at": 84.12
+    },
+    {
+     "k": "under",
+     "t": "Abdur Rahman ibn Awf",
+     "c": "#151515",
+     "mark": null,
+     "at": 86.54
+    },
+    {
+     "k": "under",
+     "t": "Abdur Rahman ibn Awf had <u>nothing</u>",
+     "c": "#151515",
+     "mark": null,
+     "at": 89.86
+    }
+   ]
+  },
+  {
+   "img": "W11",
+   "t": 90.76,
+   "move": "pop",
+   "bg": "#fefdf3",
+   "items": [
+    {
+     "k": "under",
+     "t": "made brothers",
+     "c": "#151515",
+     "mark": null,
+     "at": 92.04
+    },
+    {
+     "k": "under",
+     "t": "one of the richest of the Ansar",
+     "c": "#151515",
+     "mark": null,
+     "at": 94.66
+    },
+    {
+     "k": "under",
+     "t": "half of everything",
+     "c": "#151515",
+     "mark": null,
+     "at": 97.7
+    }
+   ]
+  },
+  {
+   "img": "W12",
+   "t": 100.08,
+   "move": "pop",
+   "bg": "#fefcf5",
+   "items": [
+    {
+     "k": "under",
+     "t": "“may Allah bless you”",
+     "c": "#151515",
+     "mark": null,
+     "at": 101.8
+    },
+    {
+     "k": "under",
+     "t": "“just show me the market”",
+     "c": "#151515",
+     "mark": "#FFE14D",
+     "at": 105.04
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2049",
+     "at": 105.72
+    }
+   ]
+  },
+  {
+   "img": "W13",
+   "t": 106.42,
+   "move": "pop",
+   "bg": "#fdfbf1",
+   "items": [
+    {
+     "k": "under",
+     "t": "same day…",
+     "c": "#151515",
+     "mark": null,
+     "at": 106.96
+    },
+    {
+     "k": "under",
+     "t": "+ profit",
+     "c": "#1FA34A",
+     "mark": null,
+     "at": 109.06
+    },
+    {
+     "k": "under",
+     "t": "+ profit on yogurt & butter",
+     "c": "#1FA34A",
+     "mark": null,
+     "at": 110.08
+    }
+   ]
+  },
+  {
+   "img": "W14",
+   "t": 111.62,
+   "move": "pop",
+   "bg": "#fefdf6",
+   "items": [
+    {
+     "k": "under",
+     "t": "one of the richest companions",
+     "c": "#151515",
+     "mark": null,
+     "at": 113.38
+    }
+   ]
+  },
+  {
+   "img": "F11",
+   "t": 114.96,
+   "move": "zin",
+   "bg": "#a7d2fc",
+   "items": [
+    {
+     "k": "cap",
+     "t": "ABU BAKR · A MERCHANT",
+     "at": 116.34
+    }
+   ]
+  },
+  {
+   "img": "W15",
+   "t": 117.42,
+   "move": "pop",
+   "bg": "#fdfcf5",
+   "items": [
+    {
+     "k": "under",
+     "t": "when he became khalifah",
+     "c": "#151515",
+     "mark": null,
+     "at": 118.32
+    },
+    {
+     "k": "quote",
+     "t": "“My people know that my profession was not incapable of providing substance to my family.”",
+     "src": "Sahih al-Bukhari 2070",
+     "at": 119.96
+    },
+    {
+     "k": "quote",
+     "t": "“…I will be busy serving the Muslim nation.”",
+     "src": "Sahih al-Bukhari 2070",
+     "at": 123.84
+    }
+   ]
+  },
+  {
+   "img": "F12",
+   "t": 127.54,
+   "move": "zin",
+   "bg": "#21100a",
+   "items": [
+    {
+     "k": "cap",
+     "t": "WHATEVER WORK THEY COULD FIND",
+     "at": 128.2
+    },
+    {
+     "k": "cap",
+     "t": "A BLACKSMITH",
+     "at": 131.88
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2091",
+     "at": 131.88
+    }
+   ]
+  },
+  {
+   "img": "F13",
+   "t": 132.86,
+   "move": "panR",
+   "bg": "#b1d5fd",
+   "items": [
+    {
+     "k": "cap",
+     "t": "BEFORE ALI'S WEDDING",
+     "at": 133.28
+    },
+    {
+     "k": "hw",
+     "t": "idhkhir",
+     "x": 1200,
+     "y": 760,
+     "size": 110,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 136.74
+    }
+   ]
+  },
+  {
+   "img": "W16",
+   "t": 137.14,
+   "move": "pop",
+   "bg": "#fdfcf6",
+   "items": [
+    {
+     "k": "under",
+     "t": "sold to the goldsmiths",
+     "c": "#C98A0B",
+     "mark": null,
+     "at": 138.32
+    }
+   ]
+  },
+  {
+   "img": "W17",
+   "t": 138.98,
+   "move": "pop",
+   "bg": "#fdfcf6",
+   "items": [
+    {
+     "k": "under",
+     "t": "his wedding feast",
+     "c": "#151515",
+     "mark": null,
+     "at": 139.86
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2089",
+     "at": 139.58
+    }
+   ]
+  },
+  {
+   "img": "F14",
+   "t": 141.06,
+   "move": "zin",
+   "bg": "#9d813c",
+   "items": [
+    {
+     "k": "cap",
+     "t": "WOMEN WORKED TOO",
+     "at": 141.46
+    },
+    {
+     "k": "capb",
+     "t": "WITH THEIR HANDS",
+     "at": 146.42
+    }
+   ]
+  },
+  {
+   "img": "W18",
+   "t": 146.86,
+   "move": "full",
+   "bg": "#fdfdf7",
+   "items": [
+    {
+     "k": "hw",
+     "t": "charity",
+     "x": 220,
+     "y": 820,
+     "size": 130,
+     "c": "#1FA34A",
+     "rot": -3,
+     "img": true,
+     "at": 148.5
+    },
+    {
+     "k": "ref",
+     "t": "Sahih Muslim 2452",
+     "at": 147.46
+    }
+   ]
+  },
+  {
+   "img": "W19",
+   "t": 149.72,
+   "move": "pop",
+   "bg": "#fdfdf7",
+   "items": [
+    {
+     "k": "under",
+     "t": "no shame in any of this",
+     "c": "#151515",
+     "mark": null,
+     "at": 151.72
+    },
+    {
+     "k": "quote",
+     "t": "“Nobody has ever eaten a better meal than that which one has earned by working with one's own hands.”",
+     "src": "Sahih al-Bukhari 2072",
+     "at": 154.82
+    }
+   ]
+  },
+  {
+   "img": "F15",
+   "t": 159.1,
+   "move": "zin",
+   "bg": "#b3dcfd",
+   "items": [
+    {
+     "k": "hw",
+     "t": "a rope",
+     "x": 1250,
+     "y": 110,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 161.5
+    },
+    {
+     "k": "hw",
+     "t": "firewood",
+     "x": 1300,
+     "y": 230,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 162.96
+    },
+    {
+     "k": "hw",
+     "t": "sell it",
+     "x": 1350,
+     "y": 350,
+     "size": 100,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 165.0
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 1471",
+     "at": 165.0
+    }
+   ]
+  },
+  {
+   "img": "W20",
+   "t": 165.46,
+   "move": "pop",
+   "bg": "#fdfdf8",
+   "items": [
+    {
+     "k": "xx",
+     "x": 280,
+     "y": 560,
+     "s": 220,
+     "img": true,
+     "at": 166.04
+    },
+    {
+     "k": "under",
+     "t": "work &gt; asking",
+     "c": "#151515",
+     "mark": "#FFE14D",
+     "at": 166.86
+    }
+   ]
+  },
+  {
+   "img": "W21",
+   "t": 167.5,
+   "move": "pop",
+   "bg": "#fefefd",
+   "items": [
+    {
+     "k": "under",
+     "t": "how you made it",
+     "c": "#151515",
+     "mark": null,
+     "at": 170.54
+    },
+    {
+     "k": "quote",
+     "t": "“Allah has permitted trade and has forbidden interest.”",
+     "src": "Surah al-Baqarah 2:275",
+     "at": 173.4
+    }
+   ]
+  },
+  {
+   "img": "W22",
+   "t": 176.56,
+   "move": "pop",
+   "bg": "#fefefe",
+   "items": [
+    {
+     "k": "xx",
+     "x": 1300,
+     "y": 120,
+     "s": 300,
+     "img": true,
+     "at": 177.32
+    },
+    {
+     "k": "under",
+     "t": "no riba",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 177.32
+    },
+    {
+     "k": "under",
+     "t": "no riba · no interest",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 178.34
+    }
+   ]
+  },
+  {
+   "img": "F16",
+   "t": 179.96,
+   "move": "zin",
+   "bg": "#a85f23",
+   "items": [
+    {
+     "k": "cap",
+     "t": "HONESTY WAS EVERYTHING",
+     "at": 180.26
+    },
+    {
+     "k": "circ",
+     "cx": 820,
+     "cy": 680,
+     "rx": 300,
+     "ry": 110,
+     "at": 186.2
+    },
+    {
+     "k": "hw",
+     "t": "wet!",
+     "x": 1180,
+     "y": 520,
+     "size": 120,
+     "c": "#fff",
+     "rot": -6,
+     "img": false,
+     "at": 188.54
+    }
+   ]
+  },
+  {
+   "img": "W23",
+   "t": 189.22,
+   "move": "pop",
+   "bg": "#fefefe",
+   "items": [
+    {
+     "k": "under",
+     "t": "“it got rained on”",
+     "c": "#151515",
+     "mark": null,
+     "at": 190.8
+    }
+   ]
+  },
+  {
+   "img": "W24",
+   "t": 191.68,
+   "move": "pop",
+   "bg": "#fdf9ea",
+   "items": [
+    {
+     "k": "under",
+     "t": "put the wet part on top",
+     "c": "#151515",
+     "mark": null,
+     "at": 194.18
+    },
+    {
+     "k": "under",
+     "t": "“He who deceives is not of me”",
+     "c": "#151515",
+     "mark": "#FFB3C7",
+     "at": 196.96
+    },
+    {
+     "k": "ref",
+     "t": "Sahih Muslim 102",
+     "at": 196.96
+    }
+   ]
+  },
+  {
+   "img": "F17",
+   "t": 199.42,
+   "move": "zin",
+   "bg": "#cc9063",
+   "items": [
+    {
+     "k": "cap",
+     "t": "HONEST & CLEAR",
+     "at": 202.5
+    },
+    {
+     "k": "cap",
+     "t": "HONEST & CLEAR = BLESSED",
+     "at": 205.7
+    },
+    {
+     "k": "ref",
+     "t": "Sahih al-Bukhari 2079",
+     "at": 205.7
+    }
+   ]
+  },
+  {
+   "img": "W25",
+   "t": 206.62,
+   "move": "pop",
+   "bg": "#fdfaeb",
+   "items": [
+    {
+     "k": "under",
+     "t": "lie & hide",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 207.04
+    },
+    {
+     "k": "under",
+     "t": "the blessing is wiped out",
+     "c": "#E31B1B",
+     "mark": null,
+     "at": 209.46
+    }
+   ]
+  },
+  {
+   "img": "F18",
+   "t": 210.9,
+   "move": "panR",
+   "bg": "#9ecffd",
+   "items": [
+    {
+     "k": "cap",
+     "t": "FRIDAY",
+     "at": 213.14
+    },
+    {
+     "k": "cap",
+     "t": "AFTER JUMUAH",
+     "at": 215.2
+    }
+   ]
+  },
+  {
+   "img": "W26",
+   "t": 216.14,
+   "move": "pop",
+   "bg": "#fdfaea",
+   "items": [
+    {
+     "k": "quote",
+     "t": "“…disperse within the land and seek from the bounty of Allah”",
+     "src": "Surah al-Jumu'ah 62:10",
+     "at": 216.24
+    },
+    {
+     "k": "under",
+     "t": "Jumuah → straight back to work",
+     "c": "#151515",
+     "mark": null,
+     "at": 220.36
+    }
+   ]
+  },
+  {
+   "img": "F19",
+   "t": 223.52,
+   "move": "zin",
+   "bg": "#acd6fe",
+   "items": [
+    {
+     "k": "hw",
+     "t": "shepherds",
+     "x": 230,
+     "y": 40,
+     "size": 90,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 226.26
+    },
+    {
+     "k": "hw",
+     "t": "traders",
+     "x": 860,
+     "y": 60,
+     "size": 90,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 226.86
+    },
+    {
+     "k": "hw",
+     "t": "farmers",
+     "x": 1420,
+     "y": 560,
+     "size": 90,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 227.9
+    },
+    {
+     "k": "hw",
+     "t": "blacksmiths",
+     "x": 120,
+     "y": 600,
+     "size": 90,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 228.8
+    },
+    {
+     "k": "hw",
+     "t": "craftsmen",
+     "x": 1160,
+     "y": 760,
+     "size": 90,
+     "c": "#fff",
+     "rot": 0,
+     "img": false,
+     "at": 229.52
+    }
+   ]
+  },
+  {
+   "img": "F20",
+   "t": 230.5,
+   "move": "zin",
+   "bg": "#bce0ff",
+   "items": [
+    {
+     "k": "hw",
+     "t": "rich",
+     "x": 420,
+     "y": 900,
+     "size": 120,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 231.14
+    },
+    {
+     "k": "hw",
+     "t": "very little",
+     "x": 1300,
+     "y": 900,
+     "size": 120,
+     "c": "#fff",
+     "rot": -2,
+     "img": false,
+     "at": 232.58
+    }
+   ]
+  },
+  {
+   "img": "F21",
+   "t": 233.58,
+   "move": "zout",
+   "bg": "#d79681",
+   "items": [
+    {
+     "k": "cap",
+     "t": "THEY ALL WORKED",
+     "at": 234.32
+    },
+    {
+     "k": "cap",
+     "t": "THEY STAYED HONEST",
+     "at": 235.2
+    },
+    {
+     "k": "cap",
+     "t": "THEY NEVER LET MONEY<br>COME BEFORE ALLAH",
+     "at": 237.24
+    }
+   ]
+  }
+ ]
+}
