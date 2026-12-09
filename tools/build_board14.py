@@ -26,9 +26,9 @@ IMAGES = {
 # [part, tag, vo, visual-builder JS, [(cue word, beat text)], camera, filler]
 S = [
  ["THE PATTERN", "sc", "Ramadan twenty twenty-seven is around eight weeks away, and for a lot of us, it's going to go the same way it always does.",
-  "IMG(1,110,120,1050,600)+HW('~8 weeks',1250,200,110,'#1FA34A',-3)+HW('Ramadan 2027',1250,340,80)+HW('(around 8 Feb · moon sighting)',1250,450,44,'#8A8F98')",
-  [("Ramadan", "Image 1 (calendar) fades in, slow zoom-in."), ("eight", "\"~8 weeks\" writes on in green."), ("same", "\"Ramadan 2027\" + small date note.")],
-  "Slow zoom-in on the circled date.", "The green circle on the calendar pulses."],
+  "IMG(1,110,120,1050,600)+CIRC(639,410,38,36,'#1FA34A')+HW('~8 weeks',1250,200,110,'#1FA34A',-3)+HW('Ramadan 2027',1250,340,80)+HW('(around 8 Feb · moon sighting)',1250,450,44,'#8A8F98')",
+  [("Ramadan", "Image 1 (calendar) fades in, slow zoom-in."), ("eight", "Green marker circle drawn round the 8th; \"~8 weeks\" writes on in green."), ("same", "\"Ramadan 2027\" + small date note.")],
+  "Slow zoom-in towards the 8th.", "The green circle on the calendar pulses."],
  ["THE PATTERN", "wb", "The first few days are strong. We pray every prayer, we read Quran, we stay off our phones.",
   "MK('day 1',160,120,110,'#1FA34A',-3)+HW('✓ every prayer',220,330,80,'#1FA34A')+HW('✓ Quran',220,450,80,'#1FA34A')+HW('✓ phone away',220,570,80,'#1FA34A')+H('read-book',1250,260,640)",
   [("first", "Marker \"day 1\" in green."), ("pray", "✓ every prayer."), ("Quran", "✓ Quran."), ("phones", "✓ phone away; Hadi reading.")],
@@ -139,11 +139,11 @@ def main():
            "Quran and hadith quote, drawn circles and crosses, Hadi poses. No rectangle pills. Times are <b>estimated</b> until the voiceover is in. "
            "Every card has a purple <b>Filler</b> line.<br><span class=\"tag sc\">SCENE</span> your image + overlays &nbsp; "
            "<span class=\"tag wb\">WHITEBOARD</span> builds item by item &nbsp; <span class=\"tag ev\">EVIDENCE</span> torn-paper Quran / hadith note"
-           "<br><br><b>IMAGES TO GENERATE (4)</b>: warm hand-drawn cartoon, clean bold outlines, soft colours, 16:9, no text, no logos; "
+           "<br><br><b>IMAGES (4, received)</b>: warm hand-drawn cartoon, clean bold outlines, soft colours, 16:9, no text, no logos; "
            "the young man is Hadi (green hoodie, white kufi with green dots), seen from behind; no other faces.<br>" + imgs)
     head = re.sub(r'<div class="sub">.*?</div>\n<div class="stats"', f'<div class="sub">{sub}</div>\n<div class="stats"', head, flags=re.S)
     extra = ("const IMG=(n,x,y,w,h)=>`<div class=\"ph\" data-k=\"photo\" style=\"left:${x}px;top:${y}px;width:${w}px;height:${h}px;"
-             "background:url(img/${n}.png) center/cover,#F6F4EF\"><span style=\"background:rgba(255,255,255,.85);padding:6px 16px;border-radius:10px\">IMAGE ${n}</span></div>`;\n")
+             "background:url(img/${n}.png) center/cover,#F6F4EF\"></div>`;\n")
     t, rows = 0.0, []
     for pt, tag, vo, sc, beats, cam, fill in S:
         words = vo.split()
